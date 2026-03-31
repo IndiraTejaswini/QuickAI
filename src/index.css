@@ -1,0 +1,21 @@
+/* 1. @import rules must be first */
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+/* 2. Optional: Tailwind theme customization comes next */
+@theme {
+    --color-primary: #5044E5;
+}
+
+/* 3. Global styles and selectors come last */
+* {
+    font-family: "Roboto", sans-serif;
+    
+}
+
+.reset-tw , .reset-tw *{
+    all : revert !important;
+}
+.cl-drawerRoot{
+    z-index: 10;
+}
